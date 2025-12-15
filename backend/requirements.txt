@@ -23,7 +23,7 @@ dnspython==2.8.0
 email-validator==2.3.0
 fastapi==0.121.1
 fastapi-cli==0.0.14
-fastapi-cloud-cli==0.3.1
+fastapi-cloud-cli==0.6.0
 Flask==3.1.2
 frozenlist==1.8.0
 google-api-core==2.27.0
