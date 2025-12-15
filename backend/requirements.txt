@@ -29,7 +29,7 @@ frozenlist==1.8.0
 google-api-core==2.27.0
 google-auth==2.43.0
 google-cloud-secret-manager==2.25.0
-googleapis-common-protos==1.71.0
+googleapis-common-protos==1.72.0
 greenlet==3.2.4
 grpc-google-iam-v1==0.14.3
 grpcio==1.76.0
